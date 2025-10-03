@@ -1,0 +1,2 @@
+[10-Jun-2025 15:39:26 Europe/Berlin] PHP Warning:  mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in C:\xampp\htdocs\lucianna-final-10-6-2025\contact-form.php on line 131
+[10-Jun-2025 15:39:26 Europe/Berlin] Mail sending failed. Email: sample@gmail.com
